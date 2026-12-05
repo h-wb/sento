@@ -44,8 +44,8 @@ To run against the cluster's qBittorrent and Prowlarr instead, use the
 `cluster` layer: `mise run cluster -- run:watch`. It adds `cluster` to the
 machine's mise environments for that command, so `mise.cluster.toml` points
 the URLs at the in-cluster services and selects the fnox `cluster` profile
-(`fnox.cluster.toml`), whose `k8s` provider reads the Prowlarr key from the
-cluster's Secret. Run it where in-cluster names resolve, such as a Paseo pod.
+(`fnox.cluster.toml`), whose `k8s` provider reads the Prowlarr key and the
+qBittorrent login from the cluster's `sento-secret`. Run it where in-cluster names resolve, such as a Paseo pod.
 Never `mise -E cluster` or `MISE_ENV=cluster`: they replace the machine's own
 environments instead of adding to them.
 
