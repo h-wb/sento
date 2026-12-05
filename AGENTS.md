@@ -11,7 +11,9 @@ stable specs in [docs/spec/](docs/spec). Current work belongs in issues.
   leave manually backgrounded processes running. Open the web URL from
   `mise daemons urls` or the Paseo service listing.
 - Keep local settings in gitignored `mise.local.toml`. Do not assume access
-  to production services or the maintainer's credentials.
+  to production services or the maintainer's credentials. The cluster's
+  services are the `cluster` layer, run as `mise run cluster -- <task>`
+  ([docs/development.md](docs/development.md#services-and-local-settings)).
 - Run checks appropriate to the change; [docs/testing/README.md](docs/testing/README.md)
   explains the suites. `mise run ci` runs the standard checks.
 - In the Paseo agent image only, run browser tests with the hidden
