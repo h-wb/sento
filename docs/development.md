@@ -80,6 +80,9 @@ Do not edit migrations that have already shipped.
 optional; the terminal workflow above needs no Paseo installation. Start
 `extensions`, then `api`, then `web` through Paseo's service controls. Restart
 web after restarting api because Paseo may assign a new API port.
+`api-cluster` is `api` in the `cluster` layer (`mise run cluster -- run:watch`),
+against the cluster's qBittorrent and Prowlarr. It shares the checkout's
+`data/` with `api`, so run one of the two.
 
 `.worktreeinclude` has Paseo copy ignored `mise.local.toml` and `fnox.toml`
 files from the source checkout into new worktrees before setup installs tools.
