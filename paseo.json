@@ -11,6 +11,10 @@
       "type": "service",
       "command": "SENTO_PORT=$PASEO_PORT SENTO_EXTENSIONS_URL=http://127.0.0.1:$PASEO_SERVICE_EXTENSIONS_PORT mise run run:watch"
     },
+    "api-cluster": {
+      "type": "service",
+      "command": "SENTO_PORT=$PASEO_PORT SENTO_EXTENSIONS_URL=http://127.0.0.1:$PASEO_SERVICE_EXTENSIONS_PORT mise run cluster -- run:watch"
+    },
     "web": {
       "type": "service",
       "command": "SENTO_API_URL=http://127.0.0.1:$PASEO_SERVICE_API_PORT mise run web:dev -- --host $HOST --port $PASEO_PORT --strictPort"
