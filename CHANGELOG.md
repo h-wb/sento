@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.9.0](https://github.com/h-wb/sento/compare/v0.8.0...v0.9.0) (2026-12-05)
+
+
+### Features
+
+* **fnox:** the cluster layer reads qBittorrent's login from sento-secret ([#114](https://github.com/h-wb/sento/issues/114)) ([e1db225](https://github.com/h-wb/sento/commit/e1db225d215f654189660a681f996a3649b7b9fa))
+* **paseo:** an api-cluster service runs the API in the cluster layer ([#113](https://github.com/h-wb/sento/issues/113)) ([6fafa21](https://github.com/h-wb/sento/commit/6fafa211ef5e0251784cdd3e1611394e846a5003))
+* the cluster profile reads the Prowlarr key from the cluster ([#110](https://github.com/h-wb/sento/issues/110)) ([e32232b](https://github.com/h-wb/sento/commit/e32232b76e48ebe2639e1882389388501bb6077a))
+* **web:** clearer dialogs for a file, correcting files and giving them to an edition ([#98](https://github.com/h-wb/sento/issues/98)) ([8d209a6](https://github.com/h-wb/sento/commit/8d209a61b5a71a580d84be2125f45cc399686855))
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/jackc/pgx/v5 to v5.13.0 ([#100](https://github.com/h-wb/sento/issues/100)) ([4cc7b91](https://github.com/h-wb/sento/commit/4cc7b91878afcbab2897b2997b73f49323d39140))
+* sweep stage temp files, read Kapitel as a chapter, guard four dialogs ([#103](https://github.com/h-wb/sento/issues/103)) ([f8b2985](https://github.com/h-wb/sento/commit/f8b2985880655437f8b0a6d4a5ab48a4a76d80f1))
+
 ## [0.8.0](https://github.com/h-wb/sento/compare/v0.7.0...v0.8.0) (2026-11-11)
 
 
