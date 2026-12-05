@@ -152,6 +152,11 @@ run = "go run ./cmd/sento"
 description = "Rebuild and restart the backend on Go changes (for supervised services)"
 run = "bash scripts/watch-api.sh"
 
+[tasks.cluster]
+description = "Run a task against the cluster's services: mise run cluster -- <task> [args]"
+raw_args = true
+run = 'MISE_ENV={{ [...mise_env, "cluster"] | join(sep=",") | quote }} exec mise run'
+
 [tasks.test]
 description = "Run Go tests"
 run = "go test ./..."
