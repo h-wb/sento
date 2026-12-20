@@ -8,6 +8,7 @@
   "timezone": "Europe/Paris",
   "prConcurrentLimit": 5,
   "prHourlyLimit": 0,
+  "platformAutomerge": false,
   "labels": [
     "dependencies"
   ],
@@ -21,6 +22,16 @@
     ]
   },
   "packageRules": [
+    {
+      "description": "Renovate merges non-major updates itself once all checks pass, one PR at a time. Not via GitHub auto-merge (platformAutomerge): the ruleset requires no checks, so it would merge before CI.",
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pinDigest"
+      ],
+      "automerge": true
+    },
     {
       "description": "Group the Go toolchain and stdlib-adjacent bumps into one PR.",
       "matchManagers": [
@@ -120,7 +131,8 @@
       "groupName": "vendored Suwayomi",
       "addLabels": [
         "suwayomi"
-      ]
+      ],
+      "automerge": false
     },
     {
       "description": "vendir is pinned twice (mise.toml for local builds, extensions/Dockerfile for the image); bump both together.",
@@ -149,7 +161,8 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "dependencyDashboardApproval": true
+      "dependencyDashboardApproval": true,
+      "automerge": false
     }
   ],
   "customManagers": [
