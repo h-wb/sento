@@ -32,7 +32,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
     -o /sento ./cmd/sento
 
 # --- runtime ---
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates tzdata
 COPY --from=build /sento /usr/local/bin/sento
 COPY --from=web /src/web/dist /app/web/dist
