@@ -116,6 +116,16 @@
       "groupName": "mise tools"
     },
     {
+      "description": "Adoptium respins (21.0.13.1+2) reach Renovate as build 100000002 (21.0.13+100000002.0.LTS), a version mise can't install. Skip them; the next regular release comes through.",
+      "matchManagers": [
+        "mise"
+      ],
+      "matchDepNames": [
+        "java"
+      ],
+      "allowedVersions": "!/\\+1\\d{8}\\./"
+    },
+    {
       "description": "The Go version in mise.toml, go.mod and the Dockerfile must move together.",
       "groupName": "Go toolchain",
       "matchDepNames": [
