@@ -113,7 +113,7 @@ jobs:
       - name: Package
         run: |
           cp LICENSE "sento-${VERSION#v}-${TARGET_GOOS}-${TARGET_GOARCH}/LICENSE"
-          cp -r web-dist "sento-${VERSION#v}-${TARGET_GOOS}-${TARGET_GOARCH}/web-dist"
+          cp -R web-dist "sento-${VERSION#v}-${TARGET_GOOS}-${TARGET_GOARCH}/web-dist"
           tar -czf "sento-${VERSION#v}-${TARGET_GOOS}-${TARGET_GOARCH}.tar.gz" \
             "sento-${VERSION#v}-${TARGET_GOOS}-${TARGET_GOARCH}"
 
