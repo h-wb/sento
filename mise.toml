@@ -21,7 +21,7 @@ gradle = "9.9.4"
 golangci-lint = "2.16.0"
 actionlint = "1.7.12"
 shellcheck = "0.12.0" # actionlint runs it over every `run:` script
-pitchfork = "2.40.0" # supervises the [daemons] dev stack
+pitchfork = "2.41.0" # supervises the [daemons] dev stack
 "go:golang.org/x/tools/gopls" = "latest"
 
 [env]
